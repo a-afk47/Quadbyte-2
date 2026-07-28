@@ -1,0 +1,21 @@
+{
+  "name": "pipes-js",
+  "version": "1.0.0",
+  "description": "Colorful animated pipes for your terminal - a Node.js port of pipes.py / pipes.sh",
+  "type": "module",
+  "bin": {
+    "pipes-js": "./bin/cli.js"
+  },
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/cli.js"
+  },
+  "keywords": ["pipes", "terminal", "animation", "cli", "ascii-art"],
+  "license": "CC-BY-SA-4.0",
+  "dependencies": {
+    "commander": "^12.1.0"
+  }
+}
